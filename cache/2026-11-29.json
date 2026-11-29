@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "word": "jõõr",
+  "wordId": 175095,
+  "forms": {
+    "SgN": "jõõr",
+    "SgG": "jõõra",
+    "SgP": "jõõra"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "kirglik, tugev tung või iha millegi järele"
+      ],
+      "usages": [
+        {
+          "text": "Pole mul tõuklejajõu jõõra ega trügijatragidust.",
+          "sources": [
+            {
+              "label": "Artur Alliksaar 2022",
+              "detail": "Artur Alliksaar. Päikesepillaja. Tartu: Ilmamaa, 2022."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
