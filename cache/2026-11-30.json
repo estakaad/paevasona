@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-30",
+  "word": "kimar",
+  "wordId": 181140,
+  "forms": {
+    "SgN": "kimar",
+    "SgG": "kimara",
+    "SgP": "kimarat"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "(peen) korts või kurd"
+      ],
+      "usages": [
+        {
+          "text": "Mees põrnitseb, kulm kimaras.",
+          "sources": []
+        },
+        {
+          "text": ".. mees ise on parajasti selles juba püsivas vanusejärgus, kus tosin juurdetekkivaid kimaraid silma ja mõni uus kurd lõua all suuremat muutust ei tähenda ..",
+          "sources": [
+            {
+              "label": "Eduard Vilde 2016 [1916], lk 5",
+              "detail": "Eduard Vilde. Mäeküla piimamees. Tallinn: Critera VMG, 2016. (Esmatrükk: Mõte, 1916.)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

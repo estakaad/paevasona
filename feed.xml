@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>kimar</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-11-30/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0200</pubDate>
+      <description>(peen) korts või kurd</description>
+    </item>
     <item>
       <title>jõõr</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-11-29/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-12/</guid>
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0300</pubDate>
       <description>ekvaatori esmakordseid ületajaid vastava kombe kohaselt ristima</description>
-    </item>
-    <item>
-      <title>esprii</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-10-11/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-11/</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0300</pubDate>
-      <description>vaimukas jutt, teravmeelne ütlemine</description>
     </item>
   </channel>
 </rss>
