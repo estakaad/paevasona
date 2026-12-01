@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "word": "loksper",
+  "wordId": 196143,
+  "forms": {
+    "SgN": "loksper",
+    "SgG": "loksperi",
+    "SgP": "loksperit"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "uskumuste kohaselt nõidade pidu, nõiasabat (nt volbriööl)",
+        "koht, kus nõiad käivad kuradiga pidutsemas"
+      ],
+      "usages": []
+    }
+  ]
+}
