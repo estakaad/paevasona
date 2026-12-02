@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "word": "ertshertsog",
+  "wordId": 164860,
+  "forms": {
+    "SgN": "ertshertsog",
+    "SgG": "ertshertsogi",
+    "SgP": "ertshertsogit"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "Habsburgide dünastia printside tiitel Austrias",
+        "selle tiitli kandja"
+      ],
+      "usages": [
+        {
+          "text": "Austria-Ungari ertshertsog Franz Ferdinand.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
