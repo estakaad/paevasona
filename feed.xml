@@ -5,8 +5,22 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>udu-umbe</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-04/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0200</pubDate>
+      <description>umbropsu</description>
+    </item>
+    <item>
+      <title>passija</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-03/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-03/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0200</pubDate>
+      <description>teenija, koduabiline</description>
+    </item>
     <item>
       <title>ertshertsog</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-02/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-16/</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0300</pubDate>
       <description>(väiksem) koduloom</description>
-    </item>
-    <item>
-      <title>murikas</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-10-15/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-15/</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0300</pubDate>
-      <description>suur lõigatud või murtud tükk leiba</description>
-    </item>
-    <item>
-      <title>mait</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-10-14/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-14/</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0300</pubDate>
-      <description>leebe kirumissõna, mida kasutatakse millegi või kellegi üle pahandades, midagi taunides, harvemini imestuse või üllatuse korral</description>
     </item>
   </channel>
 </rss>

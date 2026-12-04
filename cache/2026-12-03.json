@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "word": "passija",
+  "wordId": 214255,
+  "forms": {
+    "SgN": "passija",
+    "SgG": "passija",
+    "SgP": "passijat"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "teenija, koduabiline"
+      ],
+      "usages": []
+    }
+  ]
+}

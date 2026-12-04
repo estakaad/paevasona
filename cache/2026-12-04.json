@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "word": "udu-umbe",
+  "wordId": 250802,
+  "forms": {},
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "adv"
+      ],
+      "definitions": [
+        "umbropsu",
+        "asjata, niisama",
+        "arutult"
+      ],
+      "usages": [
+        {
+          "text": "Mõned vastused panin küll udu-umbe.",
+          "sources": []
+        },
+        {
+          "text": "Raha kühveldati udu-umbe europrojektidesse.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
