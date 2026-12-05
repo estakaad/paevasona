@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "word": "sekser",
+  "wordId": 232245,
+  "forms": {
+    "SgN": "sekser",
+    "SgG": "sekseri",
+    "SgP": "sekserit"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "valik külmi või kuumi suupisteid, hrl ühel vaagnal serveerituna"
+      ],
+      "usages": [
+        {
+          "text": "Peolaua sekser.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
