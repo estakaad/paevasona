@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-06",
+  "word": "talgud",
+  "wordId": 241674,
+  "forms": {
+    "SgN": "talgu",
+    "SgG": "talgu",
+    "SgP": "talgut"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "tasuta ühistöö pakiliste tööde kiireks sooritamiseks"
+      ],
+      "usages": [
+        {
+          "text": "Külaselts kutsub vana kooliaia korrastamise talgutele.",
+          "sources": []
+        },
+        {
+          "text": "Koristustalgud.",
+          "sources": []
+        },
+        {
+          "text": "Metsaistutustalgud.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

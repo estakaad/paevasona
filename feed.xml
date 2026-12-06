@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>talgud</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-06/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-06/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0200</pubDate>
+      <description>tasuta ühistöö pakiliste tööde kiireks sooritamiseks</description>
+    </item>
     <item>
       <title>sekser</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-05/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-18/</guid>
       <pubDate>Sun, 18 Oct 2026 00:00:00 +0300</pubDate>
       <description>(alkohoolse joogi kohta)</description>
-    </item>
-    <item>
-      <title>lollikannel</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-10-17/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-17/</guid>
-      <pubDate>Sat, 17 Oct 2026 00:00:00 +0300</pubDate>
-      <description>arvelaud</description>
     </item>
   </channel>
 </rss>
