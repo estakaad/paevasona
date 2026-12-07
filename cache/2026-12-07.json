@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "word": "paaduma",
+  "wordId": 212284,
+  "forms": {
+    "IndPrSg3": "paadub",
+    "Sup": "paaduma",
+    "Inf": "paaduda"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "v"
+      ],
+      "definitions": [
+        "hingelt tuimaks ja tundetuks või jäigaks muutuma"
+      ],
+      "usages": [
+        {
+          "text": "Kaupmehena olin jõudnud kõvasti paaduda.",
+          "sources": []
+        },
+        {
+          "text": "Süda kalgistus ja paadus.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "v"
+      ],
+      "definitions": [
+        "(hrl pinnase kohta:) kõvaks, koorikuliseks või praguliseks kuivama, kõvadeks tükkideks ühinema",
+        "(niiskusest) tükki hakkama"
+      ],
+      "usages": [
+        {
+          "text": "Põuast paadunud maa.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

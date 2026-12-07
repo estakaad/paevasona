@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>paaduma</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-07/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-07/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0200</pubDate>
+      <description>hingelt tuimaks ja tundetuks või jäigaks muutuma</description>
+    </item>
     <item>
       <title>talgud</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-06/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-19/</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0300</pubDate>
       <description>taime väike osake (nt õieleht, helves)</description>
-    </item>
-    <item>
-      <title>lauluõli</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-10-18/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-18/</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 +0300</pubDate>
-      <description>(alkohoolse joogi kohta)</description>
     </item>
   </channel>
 </rss>
