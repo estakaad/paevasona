@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-08",
+  "word": "ishias",
+  "wordId": 173121,
+  "forms": {
+    "SgN": "ishias",
+    "SgG": "ishiase",
+    "SgP": "ishiast"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "nimme-ristluu närvijuurte ja istmikunärvi valud, mis võivad kiirguda ka jalgadesse"
+      ],
+      "usages": [
+        {
+          "text": "Trepil lõi ishias jalga.",
+          "sources": []
+        },
+        {
+          "text": "Teadaolevalt kannatab paavst ishiase käes.",
+          "sources": []
+        },
+        {
+          "text": "Kes hingeldab kui pöörane, kes ishiasest köökas, kes veel kümne muu hädaga.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
