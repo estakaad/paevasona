@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "word": "apsat",
+  "wordId": 157749,
+  "forms": {
+    "SgN": "apsat",
+    "SgG": "apsati",
+    "SgP": "apsatit"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "tugiosa jalatsi kanna all"
+      ],
+      "usages": [
+        {
+          "text": "Panin tähele, et ta minust vaid veidi lühem oli, ehk küll apsatid teda kindlasti pikemaks tegid.",
+          "sources": []
+        },
+        {
+          "text": "Trotuaaril kapsat-kapsat / astub peen ja kõrge apsat ..",
+          "sources": [
+            {
+              "label": "Mart Raud",
+              "detail": "Mart Raud. Eesti kirjakeele arhiiv. Eesti Keele Instituut. 4,3 mln sedelit, kogutud 1960–2000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
