@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "word": "kudrus",
+  "wordId": 186998,
+  "forms": {
+    "SgN": "kudrus",
+    "SgG": "kudruse",
+    "SgP": "kudrust"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "väike värviline klaashelmes (rahvapärastes tikandites, helmekeedes)"
+      ],
+      "usages": [
+        {
+          "text": "Kudrustega kaunistatud tikand.",
+          "sources": []
+        },
+        {
+          "text": "Pakri tüdrukute kaelakeed koosnesid tavaliselt nurgelistest punastest või ümmargustest sinistest kudrustest.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
