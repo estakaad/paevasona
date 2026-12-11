@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "word": "taigmari",
+  "wordId": 241417,
+  "forms": {
+    "SgN": "taigmari",
+    "SgG": "taigmarja",
+    "SgP": "taigmarja"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "punast sõstart meenutavate, kuid magedate, maitsetute marjadega lehtpõõsas"
+      ],
+      "usages": []
+    }
+  ]
+}
