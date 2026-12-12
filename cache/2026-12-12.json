@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "word": "jugama",
+  "wordId": 174198,
+  "forms": {
+    "Sup": "jugama",
+    "Inf": "jugada",
+    "IndPrSg3": "jugab"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "v"
+      ],
+      "definitions": [
+        "siunama, kiruma",
+        "tõrelema, kellegagi pahandama"
+      ],
+      "usages": []
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "v"
+      ],
+      "definitions": [
+        "kiiresti jooksma või sõitma"
+      ],
+      "usages": [
+        {
+          "text": "Panin täiega jugama ja eksisin ära.",
+          "sources": []
+        },
+        {
+          "text": "Peale kontserti jugasin Raplasse sünnipäevale.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
