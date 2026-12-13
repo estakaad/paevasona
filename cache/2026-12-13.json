@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "word": "juudijuubel",
+  "wordId": 174610,
+  "forms": {
+    "SgN": "juudijuubel",
+    "SgG": "juudijuubeli",
+    "SgP": "juudijuubelit"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "sünnipäev, mil vanust näitab kahest ühesugusest numbrist koosnev arv (nt 33, 55)"
+      ],
+      "usages": [
+        {
+          "text": "Lilli juudijuubel ehk kuidas ta 22 sai.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
