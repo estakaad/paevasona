@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>kehkadivei</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-14/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0200</pubDate>
+      <description>eputav, kerglane ja edev inimene, keda ei saa tõsiselt võtta</description>
+    </item>
     <item>
       <title>juudijuubel</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-13/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-26/</guid>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0300</pubDate>
       <description>teaduslik fantastika, (teadus)ulme</description>
-    </item>
-    <item>
-      <title>tondinahk</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-10-25/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-25/</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 +0300</pubDate>
-      <description>paks sametitaoline puuvillane riie (nt raamatuköideteks, tööriiete valmistamiseks)</description>
     </item>
   </channel>
 </rss>

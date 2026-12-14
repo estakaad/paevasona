@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "word": "kehkadivei",
+  "wordId": 179863,
+  "forms": {
+    "SgN": "kehkadivei",
+    "SgG": "kehkadivei",
+    "SgP": "kehkadiveid"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "eputav, kerglane ja edev inimene, keda ei saa tõsiselt võtta"
+      ],
+      "usages": [
+        {
+          "text": "Tema meelest on lauljad parajad kehkadiveid ja laulmine pole kellegi amet.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
