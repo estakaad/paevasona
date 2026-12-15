@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-15",
+  "word": "tasapaks",
+  "wordId": 242470,
+  "forms": {
+    "SgN": "tasapaks",
+    "SgG": "tasapaksu",
+    "SgP": "tasapaksu"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "adj"
+      ],
+      "definitions": [
+        "üksluine, uudsust või vaheldust mitte pakkuv"
+      ],
+      "usages": [
+        {
+          "text": "Puänt on kulunud, ülesehitus üsna tasapaks.",
+          "sources": []
+        },
+        {
+          "text": "Lõpptulemus on see, et me elamegi sellises tasapaksus rahulolematuses.",
+          "sources": []
+        },
+        {
+          "text": "Kohati tundub huvitavaks muutuvat, aga siis jälle tasapaks.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
