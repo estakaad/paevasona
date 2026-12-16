@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-16",
+  "word": "kergeraks",
+  "wordId": 949472,
+  "forms": {
+    "SgN": "kergeraks",
+    "SgG": "kergeraksu",
+    "SgP": "kergeraksu"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "kergejõustik"
+      ],
+      "usages": [
+        {
+          "text": "Toksiti pinksi, löödi võrku, taoti kossu ja harrastati isegi kergeraksu.",
+          "sources": [
+            {
+              "label": "Mihkel Tiks 2010",
+              "detail": "Mihkel Tiks. Mängumees. Tallinn: Tänapäev, 2010."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
