@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>šlakk</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-17/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0200</pubDate>
+      <description>metallide sulatamisel, rauatöötlemisel või tahkekütuse põlemisel tekkiv paakunud või kokkusulanud tuhaosakestest koosnev jääk</description>
+    </item>
     <item>
       <title>kergeraks</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-16/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-29/</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0300</pubDate>
       <description>tihe, lähedane suhtlemine kellegagi (nt äri ajades või kurameerides)</description>
-    </item>
-    <item>
-      <title>mahlamüts</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-10-28/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-28/</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0300</pubDate>
-      <description>(halvustavalt poisikese, algaja vms kohta)</description>
     </item>
   </channel>
 </rss>

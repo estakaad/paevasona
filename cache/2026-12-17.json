@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-17",
+  "word": "šlakk",
+  "wordId": 240526,
+  "forms": {
+    "SgN": "šlakk",
+    "SgG": "šlaki",
+    "SgP": "šlakki"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "metallide sulatamisel, rauatöötlemisel või tahkekütuse põlemisel tekkiv paakunud või kokkusulanud tuhaosakestest koosnev jääk"
+      ],
+      "usages": [
+        {
+          "text": "Kõrge rauasisaldusega šlakk.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "organismi jääkained"
+      ],
+      "usages": [
+        {
+          "text": "Reklaam lubab, et infrapunasoojus stimuleerib organismi puhastumist šlakkidest.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
