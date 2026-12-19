@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-19",
+  "word": "sahvtikas",
+  "wordId": 460820,
+  "forms": {
+    "SgN": "sahvtikas",
+    "SgG": "sahvtika",
+    "SgP": "sahvtikat"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "adj"
+      ],
+      "definitions": [
+        "mahlane, mahlakas"
+      ],
+      "usages": [
+        {
+          "text": "Sahvtikas kapsaleht.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "adj"
+      ],
+      "definitions": [
+        "(värvika ja jõulise väljenduslaadi kohta)"
+      ],
+      "usages": [
+        {
+          "text": "Esitati nii mõnigi sahvtikas soolonumber.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
