@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-20",
+  "word": "sants",
+  "wordId": 462005,
+  "forms": {
+    "SgN": "sants",
+    "SgG": "santsu",
+    "SgP": "santsu"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "millegi teostumise (soodus) võimalus, millegi võimalik-olek (tulevikus)"
+      ],
+      "usages": [
+        {
+          "text": "Käib võimuvõitlus ja tahetakse pukis oleva vallavanema santse vähendada.",
+          "sources": []
+        },
+        {
+          "text": "Väike sants, et asjad hästi lähevad, on olemas.",
+          "sources": []
+        },
+        {
+          "text": "Isa oli vihane, et ma tema tütre santsud lörri ajasin.",
+          "sources": [
+            {
+              "label": "Krista Suits 2022",
+              "detail": "Winston Graham. Poldark. Väändunud mõõk. Üheteistkümnes Poldarki raamat. Cornwalli romaan, 1815. Inglise keelest tõlkinud Krista Suits. Tallinn: Varrak, 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "töökoht, teenistus, hrl meremeestel"
+      ],
+      "usages": []
+    }
+  ]
+}

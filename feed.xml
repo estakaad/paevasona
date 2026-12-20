@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>sants</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-20/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-20/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0200</pubDate>
+      <description>millegi teostumise (soodus) võimalus, millegi võimalik-olek (tulevikus)</description>
+    </item>
     <item>
       <title>sahvtikas</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-19/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-01/</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0200</pubDate>
       <description>(ääretasa, pilgeni täis oleku või sellise täitumise kohta)</description>
-    </item>
-    <item>
-      <title>sänikael</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-10-31/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-10-31/</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0300</pubDate>
-      <description>(põikpäise, isemeelse, sõnakuulmatu inimene kohta, ka kirumissõnana)</description>
     </item>
   </channel>
 </rss>
