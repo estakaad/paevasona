@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "word": "õgilas",
+  "wordId": 1385675,
+  "forms": {
+    "SgN": "õgilas",
+    "SgG": "õgila",
+    "SgP": "õgilat"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "adj"
+      ],
+      "definitions": [
+        "(hrl looma, harvemini inimese kohta:) ahne sööma või jooma, ahmides ja palju sööv"
+      ],
+      "usages": [
+        {
+          "text": "Mutt on õgilas loom.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
