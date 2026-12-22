@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>velpalt</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-22/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0200</pubDate>
+      <description>kavalalt, kelmilt</description>
+    </item>
     <item>
       <title>õgilas</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-21/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-03/</guid>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0200</pubDate>
       <description>lõbus pidu, lustlik oleng</description>
-    </item>
-    <item>
-      <title>kilplus</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-11-02/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-02/</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0200</pubDate>
-      <description>(kohtlase või rumala, kilplase moodi ebaotstarbeka tegutsemise kohta)</description>
     </item>
   </channel>
 </rss>

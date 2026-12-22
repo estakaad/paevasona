@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "word": "velpalt",
+  "wordId": 255491,
+  "forms": {},
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "adv"
+      ],
+      "definitions": [
+        "kavalalt, kelmilt"
+      ],
+      "usages": [
+        {
+          "text": "Siin rebasena velpalt vakka, / seal kostes targu-tobedalt / ta tülli ajas .. / häid noori seljatakka ..",
+          "sources": [
+            {
+              "label": "Betti Alver",
+              "detail": "Betti Alver. Eesti kirjakeele arhiiv. Eesti Keele Instituut. 4,3 mln sedelit, kogutud 1960–2000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
