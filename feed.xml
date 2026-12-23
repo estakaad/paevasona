@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>varul</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-23/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0200</pubDate>
+      <description>millegi ajal, aegu</description>
+    </item>
     <item>
       <title>velpalt</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-22/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-04/</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0200</pubDate>
       <description>hrl naise alakeha ja reite kujundatud nurk istumisel</description>
-    </item>
-    <item>
-      <title>pilgar</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-11-03/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-03/</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0200</pubDate>
-      <description>lõbus pidu, lustlik oleng</description>
     </item>
   </channel>
 </rss>

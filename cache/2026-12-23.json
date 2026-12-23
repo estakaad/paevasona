@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-23",
+  "word": "varul",
+  "wordId": 254451,
+  "forms": {},
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "postp"
+      ],
+      "definitions": [
+        "millegi ajal, aegu"
+      ],
+      "usages": [
+        {
+          "text": "Jõudis koju veel valge varul.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
