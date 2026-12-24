@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-24",
+  "word": "tähematk",
+  "wordId": 1330076,
+  "forms": {
+    "SgN": "tähematk",
+    "SgG": "tähematka",
+    "SgP": "tähematka"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "mitmele matkarühmale korraldatud matk koos ühisüritustega"
+      ],
+      "usages": []
+    }
+  ]
+}
