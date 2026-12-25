@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "word": "taskuhuvi",
+  "wordId": 479334,
+  "forms": {
+    "SgN": "taskuhuvi",
+    "SgG": "taskuhuvi",
+    "SgP": "taskuhuvi"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "isiklik või kitsa kildkonna kasusaamine (tegevuse või püüdluste eesmärgina)"
+      ],
+      "usages": [
+        {
+          "text": "Nende retoorikas on olulisel kohal vastandumine omaenese taskuhuve teenivale poliitilisele klassile.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

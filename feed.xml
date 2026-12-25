@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>taskuhuvi</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-25/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-25/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0200</pubDate>
+      <description>isiklik või kitsa kildkonna kasusaamine (tegevuse või püüdluste eesmärgina)</description>
+    </item>
     <item>
       <title>tähematk</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-24/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-06/</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0200</pubDate>
       <description>(küünealusesse kogunenud mustuse, küünemusta kohta)</description>
-    </item>
-    <item>
-      <title>ulaharitlane</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-11-05/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-05/</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0200</pubDate>
-      <description>mittetöötav või sageli jõude elav haritlane</description>
     </item>
   </channel>
 </rss>
