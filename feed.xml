@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ätel</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-26/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-26/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0200</pubDate>
+      <description>kaasaskantav sangaga ning sügava kaanega sööginõu toiduvalmistamiseks välitingimustes</description>
+    </item>
     <item>
       <title>taskuhuvi</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-25/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-07/</guid>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0200</pubDate>
       <description>kaaliumpermanganaadi lahus</description>
-    </item>
-    <item>
-      <title>leinarant</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-11-06/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-06/</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0200</pubDate>
-      <description>(küünealusesse kogunenud mustuse, küünemusta kohta)</description>
     </item>
   </channel>
 </rss>

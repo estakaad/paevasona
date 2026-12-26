@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-26",
+  "word": "ätel",
+  "wordId": 507954,
+  "forms": {
+    "SgN": "ätel",
+    "SgG": "ätla",
+    "SgP": "ätelt"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "kaasaskantav sangaga ning sügava kaanega sööginõu toiduvalmistamiseks välitingimustes"
+      ],
+      "usages": [
+        {
+          "text": "Mitmelt poolt sirutati kruuse ja ätlaid supijagaja poole.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
