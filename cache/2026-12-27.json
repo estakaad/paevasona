@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-27",
+  "word": "tallatakso",
+  "wordId": 1471755,
+  "forms": {
+    "SgN": "tallatakso",
+    "SgG": "tallatakso",
+    "SgP": "tallataksot"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "(kõndimise, jalgsi liikumise kohta)"
+      ],
+      "usages": [
+        {
+          "text": "Võib hääletada, sõita bussiga või kel veel võhma, saab kasutada tallataksot.",
+          "sources": []
+        },
+        {
+          "text": "Kui on valida tallatakso ja ratta vahel, siis võtan ma alati ratta.",
+          "sources": []
+        },
+        {
+          "text": "Liiklesime tallatakso ja metrooga, ainult lennujaamast hotelli kasutasime taksoteenust.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
