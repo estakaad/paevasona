@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>sobe</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-28/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0200</pubDate>
+      <description>(kõigile) sobiv, lihtne ja hea, lahe</description>
+    </item>
     <item>
       <title>tallatakso</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-27/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-09/</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0200</pubDate>
       <description>edev, eputav</description>
-    </item>
-    <item>
-      <title>flüügel</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-11-08/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-08/</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0200</pubDate>
-      <description>tiivakujulise rõhtasendis kõlakastiga klaver</description>
     </item>
   </channel>
 </rss>

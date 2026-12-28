@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-28",
+  "word": "sobe",
+  "wordId": 234864,
+  "forms": {
+    "SgN": "sobe",
+    "SgG": "sobeda",
+    "SgP": "sobedat"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "adj"
+      ],
+      "definitions": [
+        "(kõigile) sobiv, lihtne ja hea, lahe"
+      ],
+      "usages": [
+        {
+          "text": "Sobeda jutuga mees.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
