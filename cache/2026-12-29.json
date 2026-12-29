@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "word": "tippmamsel",
+  "wordId": 244979,
+  "forms": {
+    "SgN": "tippmamsel",
+    "SgG": "tippmamsli",
+    "SgP": "tippmamslit"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "omaaegne (kutseline) kirjutusmasinal kirjutaja"
+      ],
+      "usages": []
+    }
+  ]
+}

@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>tippmamsel</title>
+      <link>https://xn--pevasna-5wa1n.ee/2026-12-29/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0200</pubDate>
+      <description>omaaegne (kutseline) kirjutusmasinal kirjutaja</description>
+    </item>
     <item>
       <title>sobe</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-28/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-10/</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0200</pubDate>
       <description>suur vana mänd</description>
-    </item>
-    <item>
-      <title>hepik</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-11-09/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-09/</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0200</pubDate>
-      <description>edev, eputav</description>
     </item>
   </channel>
 </rss>
