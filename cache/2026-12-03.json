@@ -1,11 +1,11 @@
 {
   "date": "2026-12-03",
-  "word": "passija",
-  "wordId": 214255,
+  "word": "ertshertsog",
+  "wordId": 164860,
   "forms": {
-    "SgN": "passija",
-    "SgG": "passija",
-    "SgP": "passijat"
+    "SgN": "ertshertsog",
+    "SgG": "ertshertsogi",
+    "SgP": "ertshertsogit"
   },
   "lexemes": [
     {
@@ -14,9 +14,15 @@
         "s"
       ],
       "definitions": [
-        "teenija, koduabiline"
+        "Habsburgide dünastia printside tiitel Austrias",
+        "selle tiitli kandja"
       ],
-      "usages": []
+      "usages": [
+        {
+          "text": "Austria-Ungari ertshertsog Franz Ferdinand.",
+          "sources": []
+        }
+      ]
     }
   ]
 }

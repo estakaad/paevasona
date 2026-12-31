@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "word": "vedus",
+  "wordId": 255040,
+  "forms": {
+    "SgN": "vedus",
+    "SgG": "vedusa",
+    "SgP": "vedusat"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "adj"
+      ],
+      "definitions": [
+        "tõhus, sobiv",
+        "(tuule kohta:) purjetamiseks soodus, hea"
+      ],
+      "usages": [
+        {
+          "text": "Vedusad tuuled.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

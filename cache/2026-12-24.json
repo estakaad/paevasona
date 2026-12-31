@@ -1,22 +1,23 @@
 {
   "date": "2026-12-24",
-  "word": "tähematk",
-  "wordId": 1330076,
-  "forms": {
-    "SgN": "tähematk",
-    "SgG": "tähematka",
-    "SgP": "tähematka"
-  },
+  "word": "varul",
+  "wordId": 254451,
+  "forms": {},
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "s"
+        "postp"
       ],
       "definitions": [
-        "mitmele matkarühmale korraldatud matk koos ühisüritustega"
+        "millegi ajal, aegu"
       ],
-      "usages": []
+      "usages": [
+        {
+          "text": "Jõudis koju veel valge varul.",
+          "sources": []
+        }
+      ]
     }
   ]
 }

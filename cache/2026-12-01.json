@@ -1,11 +1,11 @@
 {
   "date": "2026-12-01",
-  "word": "loksper",
-  "wordId": 196143,
+  "word": "kimar",
+  "wordId": 181140,
   "forms": {
-    "SgN": "loksper",
-    "SgG": "loksperi",
-    "SgP": "loksperit"
+    "SgN": "kimar",
+    "SgG": "kimara",
+    "SgP": "kimarat"
   },
   "lexemes": [
     {
@@ -14,10 +14,23 @@
         "s"
       ],
       "definitions": [
-        "uskumuste kohaselt nõidade pidu, nõiasabat (nt volbriööl)",
-        "koht, kus nõiad käivad kuradiga pidutsemas"
+        "(peen) korts või kurd"
       ],
-      "usages": []
+      "usages": [
+        {
+          "text": "Mees põrnitseb, kulm kimaras.",
+          "sources": []
+        },
+        {
+          "text": ".. mees ise on parajasti selles juba püsivas vanusejärgus, kus tosin juurdetekkivaid kimaraid silma ja mõni uus kurd lõua all suuremat muutust ei tähenda ..",
+          "sources": [
+            {
+              "label": "Eduard Vilde 2016 [1916], lk 5",
+              "detail": "Eduard Vilde. Mäeküla piimamees. Tallinn: Critera VMG, 2016. (Esmatrükk: Mõte, 1916.)"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,24 +1,24 @@
 {
   "date": "2026-11-13",
-  "word": "kööga",
-  "wordId": 190742,
-  "forms": {},
+  "word": "ajutrust",
+  "wordId": 155849,
+  "forms": {
+    "SgN": "ajutrust",
+    "SgG": "ajutrusti",
+    "SgP": "ajutrusti"
+  },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "adv"
+        "s"
       ],
       "definitions": [
-        "(tulemuselt) ebaõnnestunud, nurjunud, edasiseks kõlbmatu"
+        "mingi laiahaardelise ürituse kavandamisel ja juhtimisel tegutsev võimekate inimeste rühm"
       ],
       "usages": [
         {
-          "text": "Vahest ehk paar-kolm suve peavadki vastu ja siis on kööga.",
-          "sources": []
-        },
-        {
-          "text": "Eestis on kalaga kööga, meri on solgitud.",
+          "text": "Konflikt muutis peaministri ajutrusti väga murelikuks.",
           "sources": []
         }
       ]

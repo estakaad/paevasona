@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
-  "word": "tallatakso",
-  "wordId": 1471755,
+  "word": "ätel",
+  "wordId": 507954,
   "forms": {
-    "SgN": "tallatakso",
-    "SgG": "tallatakso",
-    "SgP": "tallataksot"
+    "SgN": "ätel",
+    "SgG": "ätla",
+    "SgP": "ätelt"
   },
   "lexemes": [
     {
@@ -14,19 +14,11 @@
         "s"
       ],
       "definitions": [
-        "(kõndimise, jalgsi liikumise kohta)"
+        "kaasaskantav sangaga ning sügava kaanega sööginõu toiduvalmistamiseks välitingimustes"
       ],
       "usages": [
         {
-          "text": "Võib hääletada, sõita bussiga või kel veel võhma, saab kasutada tallataksot.",
-          "sources": []
-        },
-        {
-          "text": "Kui on valida tallatakso ja ratta vahel, siis võtan ma alati ratta.",
-          "sources": []
-        },
-        {
-          "text": "Liiklesime tallatakso ja metrooga, ainult lennujaamast hotelli kasutasime taksoteenust.",
+          "text": "Mitmelt poolt sirutati kruuse ja ätlaid supijagaja poole.",
           "sources": []
         }
       ]

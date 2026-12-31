@@ -1,44 +1,32 @@
 {
   "date": "2026-12-07",
-  "word": "paaduma",
-  "wordId": 212284,
+  "word": "talgud",
+  "wordId": 241674,
   "forms": {
-    "IndPrSg3": "paadub",
-    "Sup": "paaduma",
-    "Inf": "paaduda"
+    "SgN": "talgu",
+    "SgG": "talgu",
+    "SgP": "talgut"
   },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "v"
+        "s"
       ],
       "definitions": [
-        "hingelt tuimaks ja tundetuks või jäigaks muutuma"
+        "tasuta ühistöö pakiliste tööde kiireks sooritamiseks"
       ],
       "usages": [
         {
-          "text": "Kaupmehena olin jõudnud kõvasti paaduda.",
+          "text": "Külaselts kutsub vana kooliaia korrastamise talgutele.",
           "sources": []
         },
         {
-          "text": "Süda kalgistus ja paadus.",
+          "text": "Koristustalgud.",
           "sources": []
-        }
-      ]
-    },
-    {
-      "dataset": "eki",
-      "pos": [
-        "v"
-      ],
-      "definitions": [
-        "(hrl pinnase kohta:) kõvaks, koorikuliseks või praguliseks kuivama, kõvadeks tükkideks ühinema",
-        "(niiskusest) tükki hakkama"
-      ],
-      "usages": [
+        },
         {
-          "text": "Põuast paadunud maa.",
+          "text": "Metsaistutustalgud.",
           "sources": []
         }
       ]

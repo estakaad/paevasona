@@ -1,24 +1,39 @@
 {
   "date": "2026-12-13",
-  "word": "juudijuubel",
-  "wordId": 174610,
+  "word": "jugama",
+  "wordId": 174198,
   "forms": {
-    "SgN": "juudijuubel",
-    "SgG": "juudijuubeli",
-    "SgP": "juudijuubelit"
+    "Sup": "jugama",
+    "Inf": "jugada",
+    "IndPrSg3": "jugab"
   },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "s"
+        "v"
       ],
       "definitions": [
-        "sünnipäev, mil vanust näitab kahest ühesugusest numbrist koosnev arv (nt 33, 55)"
+        "siunama, kiruma",
+        "tõrelema, kellegagi pahandama"
+      ],
+      "usages": []
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "v"
+      ],
+      "definitions": [
+        "kiiresti jooksma või sõitma"
       ],
       "usages": [
         {
-          "text": "Lilli juudijuubel ehk kuidas ta 22 sai.",
+          "text": "Panin täiega jugama ja eksisin ära.",
+          "sources": []
+        },
+        {
+          "text": "Peale kontserti jugasin Raplasse sünnipäevale.",
           "sources": []
         }
       ]

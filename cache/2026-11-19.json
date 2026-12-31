@@ -1,11 +1,11 @@
 {
   "date": "2026-11-19",
-  "word": "ambroosia",
-  "wordId": 156927,
+  "word": "lõmm",
+  "wordId": 197586,
   "forms": {
-    "SgN": "ambroosia",
-    "SgG": "ambroosia",
-    "SgP": "ambroosiat"
+    "SgN": "lõmm",
+    "SgG": "lõmmu",
+    "SgP": "lõmmu"
   },
   "lexemes": [
     {
@@ -14,54 +14,18 @@
         "s"
       ],
       "definitions": [
-        "(Kreeka mütoloogias:) surematuks tegev jumalate toit, ka healõhnaline salv"
+        "puuhalg laastude või peergude kiskumiseks, ka kütteks"
       ],
       "usages": [
         {
-          "text": "Jumalad sõid ambroosiat ja jõid nektarit.",
+          "text": "Lõmm kuivab ahjul.",
           "sources": []
-        }
-      ]
-    },
-    {
-      "dataset": "eki",
-      "pos": [
-        "s"
-      ],
-      "definitions": [
-        "(millegi väga meeldiva kohta)"
-      ],
-      "usages": [
+        },
         {
-          "text": "Muusika oli sulaselge ambroosia mu kõrvadele.",
+          "text": "Korvi tegemiseks lõhutakse lõmm kirvega 1–2 cm paksusteks laastudeks.",
           "sources": []
         }
       ]
-    },
-    {
-      "dataset": "eki",
-      "pos": [
-        "s"
-      ],
-      "definitions": [
-        "Ameerikast pärinev, umbrohuna kõigil mandreil levinud tiheda puhmana kasvav rohttaim või (pool)põõsas"
-      ],
-      "usages": [
-        {
-          "text": "Sel nädalal olid õhus peamised allergeenid puju, ambroosia ja kõrreliste õietolm.",
-          "sources": []
-        }
-      ]
-    },
-    {
-      "dataset": "eki",
-      "pos": [
-        "s"
-      ],
-      "definitions": [
-        "seeneniidistik, mis kasvab puiduüraskite käikudes ja millest need putukad toituvad"
-      ],
-      "usages": []
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "word": "šnabilivopski",
-  "wordId": 240530,
+  "word": "šlakk",
+  "wordId": 240526,
   "forms": {
-    "SgN": "šnabilivopski",
-    "SgG": "šnabilivopski",
-    "SgP": "šnabilivopskit"
+    "SgN": "šlakk",
+    "SgG": "šlaki",
+    "SgP": "šlakki"
   },
   "lexemes": [
     {
@@ -14,17 +14,27 @@
         "s"
       ],
       "definitions": [
-        "kange alkohoolne jook"
+        "metallide sulatamisel, rauatöötlemisel või tahkekütuse põlemisel tekkiv paakunud või kokkusulanud tuhaosakestest koosnev jääk"
       ],
       "usages": [
         {
-          "text": "Yliõpilaselu ja Kuku klubi suhtlust ja ideeloomet kandsid õllekorv ja šnabilivopski.",
-          "sources": [
-            {
-              "label": "Lauri Sommer 2015",
-              "detail": "Lauri Sommer. Alkokultuur ja narkokultuur. – Müürileht 24.10.2015. https://www.muurileht.ee/alkokultuur-ja-narkokultuur/"
-            }
-          ]
+          "text": "Kõrge rauasisaldusega šlakk.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "organismi jääkained"
+      ],
+      "usages": [
+        {
+          "text": "Reklaam lubab, et infrapunasoojus stimuleerib organismi puhastumist šlakkidest.",
+          "sources": []
         }
       ]
     }

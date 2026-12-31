@@ -1,11 +1,11 @@
 {
   "date": "2026-12-09",
-  "word": "apsat",
-  "wordId": 157749,
+  "word": "ishias",
+  "wordId": 173121,
   "forms": {
-    "SgN": "apsat",
-    "SgG": "apsati",
-    "SgP": "apsatit"
+    "SgN": "ishias",
+    "SgG": "ishiase",
+    "SgP": "ishiast"
   },
   "lexemes": [
     {
@@ -14,21 +14,20 @@
         "s"
       ],
       "definitions": [
-        "tugiosa jalatsi kanna all"
+        "nimme-ristluu närvijuurte ja istmikunärvi valud, mis võivad kiirguda ka jalgadesse"
       ],
       "usages": [
         {
-          "text": "Panin tähele, et ta minust vaid veidi lühem oli, ehk küll apsatid teda kindlasti pikemaks tegid.",
+          "text": "Trepil lõi ishias jalga.",
           "sources": []
         },
         {
-          "text": "Trotuaaril kapsat-kapsat / astub peen ja kõrge apsat ..",
-          "sources": [
-            {
-              "label": "Mart Raud",
-              "detail": "Mart Raud. Eesti kirjakeele arhiiv. Eesti Keele Instituut. 4,3 mln sedelit, kogutud 1960–2000."
-            }
-          ]
+          "text": "Teadaolevalt kannatab paavst ishiase käes.",
+          "sources": []
+        },
+        {
+          "text": "Kes hingeldab kui pöörane, kes ishiasest köökas, kes veel kümne muu hädaga.",
+          "sources": []
         }
       ]
     }

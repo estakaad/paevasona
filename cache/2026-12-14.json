@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "word": "kehkadivei",
-  "wordId": 179863,
+  "word": "juudijuubel",
+  "wordId": 174610,
   "forms": {
-    "SgN": "kehkadivei",
-    "SgG": "kehkadivei",
-    "SgP": "kehkadiveid"
+    "SgN": "juudijuubel",
+    "SgG": "juudijuubeli",
+    "SgP": "juudijuubelit"
   },
   "lexemes": [
     {
@@ -14,11 +14,11 @@
         "s"
       ],
       "definitions": [
-        "eputav, kerglane ja edev inimene, keda ei saa tõsiselt võtta"
+        "sünnipäev, mil vanust näitab kahest ühesugusest numbrist koosnev arv (nt 33, 55)"
       ],
       "usages": [
         {
-          "text": "Tema meelest on lauljad parajad kehkadiveid ja laulmine pole kellegi amet.",
+          "text": "Lilli juudijuubel ehk kuidas ta 22 sai.",
           "sources": []
         }
       ]

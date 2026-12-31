@@ -1,20 +1,24 @@
 {
   "date": "2026-11-14",
-  "word": "orastele",
-  "wordId": 211546,
+  "word": "kööga",
+  "wordId": 190742,
   "forms": {},
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "vrm"
+        "adv"
       ],
       "definitions": [
-        "lootuse peale, millegi tulevikus saada loodetava peale"
+        "(tulemuselt) ebaõnnestunud, nurjunud, edasiseks kõlbmatu"
       ],
       "usages": [
         {
-          "text": "Orastele rajatud plaan.",
+          "text": "Vahest ehk paar-kolm suve peavadki vastu ja siis on kööga.",
+          "sources": []
+        },
+        {
+          "text": "Eestis on kalaga kööga, meri on solgitud.",
           "sources": []
         }
       ]

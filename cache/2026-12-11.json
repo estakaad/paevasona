@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "word": "taigmari",
-  "wordId": 241417,
+  "word": "kudrus",
+  "wordId": 186998,
   "forms": {
-    "SgN": "taigmari",
-    "SgG": "taigmarja",
-    "SgP": "taigmarja"
+    "SgN": "kudrus",
+    "SgG": "kudruse",
+    "SgP": "kudrust"
   },
   "lexemes": [
     {
@@ -14,9 +14,18 @@
         "s"
       ],
       "definitions": [
-        "punast sõstart meenutavate, kuid magedate, maitsetute marjadega lehtpõõsas"
+        "väike värviline klaashelmes (rahvapärastes tikandites, helmekeedes)"
       ],
-      "usages": []
+      "usages": [
+        {
+          "text": "Kudrustega kaunistatud tikand.",
+          "sources": []
+        },
+        {
+          "text": "Pakri tüdrukute kaelakeed koosnesid tavaliselt nurgelistest punastest või ümmargustest sinistest kudrustest.",
+          "sources": []
+        }
+      ]
     }
   ]
 }

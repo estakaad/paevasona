@@ -1,24 +1,26 @@
 {
   "date": "2026-12-05",
-  "word": "sekser",
-  "wordId": 232245,
-  "forms": {
-    "SgN": "sekser",
-    "SgG": "sekseri",
-    "SgP": "sekserit"
-  },
+  "word": "udu-umbe",
+  "wordId": 250802,
+  "forms": {},
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "s"
+        "adv"
       ],
       "definitions": [
-        "valik külmi või kuumi suupisteid, hrl ühel vaagnal serveerituna"
+        "umbropsu",
+        "asjata, niisama",
+        "arutult"
       ],
       "usages": [
         {
-          "text": "Peolaua sekser.",
+          "text": "Mõned vastused panin küll udu-umbe.",
+          "sources": []
+        },
+        {
+          "text": "Raha kühveldati udu-umbe europrojektidesse.",
           "sources": []
         }
       ]

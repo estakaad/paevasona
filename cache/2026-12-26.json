@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "word": "ätel",
-  "wordId": 507954,
+  "word": "taskuhuvi",
+  "wordId": 479334,
   "forms": {
-    "SgN": "ätel",
-    "SgG": "ätla",
-    "SgP": "ätelt"
+    "SgN": "taskuhuvi",
+    "SgG": "taskuhuvi",
+    "SgP": "taskuhuvi"
   },
   "lexemes": [
     {
@@ -14,11 +14,11 @@
         "s"
       ],
       "definitions": [
-        "kaasaskantav sangaga ning sügava kaanega sööginõu toiduvalmistamiseks välitingimustes"
+        "isiklik või kitsa kildkonna kasusaamine (tegevuse või püüdluste eesmärgina)"
       ],
       "usages": [
         {
-          "text": "Mitmelt poolt sirutati kruuse ja ätlaid supijagaja poole.",
+          "text": "Nende retoorikas on olulisel kohal vastandumine omaenese taskuhuve teenivale poliitilisele klassile.",
           "sources": []
         }
       ]

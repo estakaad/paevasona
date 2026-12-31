@@ -1,11 +1,11 @@
 {
   "date": "2026-11-28",
-  "word": "kirs",
-  "wordId": 181853,
+  "word": "tibutagi",
+  "wordId": 1138196,
   "forms": {
-    "SgN": "kirs",
-    "SgG": "kirre",
-    "SgP": "kirt"
+    "SgN": "tibutagi",
+    "SgG": "tibutagi",
+    "SgP": "tibutagi"
   },
   "lexemes": [
     {
@@ -14,9 +14,18 @@
         "s"
       ],
       "definitions": [
-        "veel sulamata maasisene, ka maapealne jää või jäätükk"
+        "(mõnust, õnnest, erutusest tingitud) kananahk ihul"
       ],
-      "usages": []
+      "usages": [
+        {
+          "text": "Mul tuleb suurest härdusest ikka veel tibutagi ihule, kui seda lugu meenutan.",
+          "sources": []
+        },
+        {
+          "text": "Jahe augustiõhk tungib tuppa ning toob ihule tibutagi.",
+          "sources": []
+        }
+      ]
     }
   ]
 }

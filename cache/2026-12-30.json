@@ -1,28 +1,22 @@
 {
   "date": "2026-12-30",
-  "word": "vedus",
-  "wordId": 255040,
+  "word": "tippmamsel",
+  "wordId": 244979,
   "forms": {
-    "SgN": "vedus",
-    "SgG": "vedusa",
-    "SgP": "vedusat"
+    "SgN": "tippmamsel",
+    "SgG": "tippmamsli",
+    "SgP": "tippmamslit"
   },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "adj"
+        "s"
       ],
       "definitions": [
-        "tõhus, sobiv",
-        "(tuule kohta:) purjetamiseks soodus, hea"
+        "omaaegne (kutseline) kirjutusmasinal kirjutaja"
       ],
-      "usages": [
-        {
-          "text": "Vedusad tuuled.",
-          "sources": []
-        }
-      ]
+      "usages": []
     }
   ]
 }

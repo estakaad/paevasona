@@ -1,22 +1,27 @@
 {
   "date": "2026-12-29",
-  "word": "tippmamsel",
-  "wordId": 244979,
+  "word": "sobe",
+  "wordId": 234864,
   "forms": {
-    "SgN": "tippmamsel",
-    "SgG": "tippmamsli",
-    "SgP": "tippmamslit"
+    "SgN": "sobe",
+    "SgG": "sobeda",
+    "SgP": "sobedat"
   },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "s"
+        "adj"
       ],
       "definitions": [
-        "omaaegne (kutseline) kirjutusmasinal kirjutaja"
+        "(kõigile) sobiv, lihtne ja hea, lahe"
       ],
-      "usages": []
+      "usages": [
+        {
+          "text": "Sobeda jutuga mees.",
+          "sources": []
+        }
+      ]
     }
   ]
 }

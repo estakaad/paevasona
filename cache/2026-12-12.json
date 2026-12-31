@@ -1,42 +1,22 @@
 {
   "date": "2026-12-12",
-  "word": "jugama",
-  "wordId": 174198,
+  "word": "taigmari",
+  "wordId": 241417,
   "forms": {
-    "Sup": "jugama",
-    "Inf": "jugada",
-    "IndPrSg3": "jugab"
+    "SgN": "taigmari",
+    "SgG": "taigmarja",
+    "SgP": "taigmarja"
   },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "v"
+        "s"
       ],
       "definitions": [
-        "siunama, kiruma",
-        "tõrelema, kellegagi pahandama"
+        "punast sõstart meenutavate, kuid magedate, maitsetute marjadega lehtpõõsas"
       ],
       "usages": []
-    },
-    {
-      "dataset": "eki",
-      "pos": [
-        "v"
-      ],
-      "definitions": [
-        "kiiresti jooksma või sõitma"
-      ],
-      "usages": [
-        {
-          "text": "Panin täiega jugama ja eksisin ära.",
-          "sources": []
-        },
-        {
-          "text": "Peale kontserti jugasin Raplasse sünnipäevale.",
-          "sources": []
-        }
-      ]
     }
   ]
 }

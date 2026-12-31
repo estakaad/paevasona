@@ -1,32 +1,24 @@
 {
   "date": "2026-12-15",
-  "word": "tasapaks",
-  "wordId": 242470,
+  "word": "kehkadivei",
+  "wordId": 179863,
   "forms": {
-    "SgN": "tasapaks",
-    "SgG": "tasapaksu",
-    "SgP": "tasapaksu"
+    "SgN": "kehkadivei",
+    "SgG": "kehkadivei",
+    "SgP": "kehkadiveid"
   },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "adj"
+        "s"
       ],
       "definitions": [
-        "üksluine, uudsust või vaheldust mitte pakkuv"
+        "eputav, kerglane ja edev inimene, keda ei saa tõsiselt võtta"
       ],
       "usages": [
         {
-          "text": "Puänt on kulunud, ülesehitus üsna tasapaks.",
-          "sources": []
-        },
-        {
-          "text": "Lõpptulemus on see, et me elamegi sellises tasapaksus rahulolematuses.",
-          "sources": []
-        },
-        {
-          "text": "Kohati tundub huvitavaks muutuvat, aga siis jälle tasapaks.",
+          "text": "Tema meelest on lauljad parajad kehkadiveid ja laulmine pole kellegi amet.",
           "sources": []
         }
       ]

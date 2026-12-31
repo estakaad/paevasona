@@ -1,11 +1,11 @@
 {
   "date": "2026-11-16",
-  "word": "inar",
-  "wordId": 1441768,
+  "word": "titevarbad",
+  "wordId": 483168,
   "forms": {
-    "SgN": "inar",
-    "SgG": "inara",
-    "SgP": "inarat"
+    "SgN": "titevarvas",
+    "SgG": "titevarba",
+    "SgP": "titevarvast"
   },
   "lexemes": [
     {
@@ -14,12 +14,11 @@
         "s"
       ],
       "definitions": [
-        "õhukeseks kulunud riie",
-        "kalts, räbal"
+        "õlu või viin, millega vanasti kostitati lapse sünni puhul"
       ],
       "usages": [
         {
-          "text": "Pole hilpu ega inarat seljas.",
+          "text": "Külalistele anti titevarbaid.",
           "sources": []
         }
       ]

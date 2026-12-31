@@ -1,11 +1,11 @@
 {
   "date": "2026-11-21",
-  "word": "pärgel",
-  "wordId": 223659,
+  "word": "tuuletallaja",
+  "wordId": 248752,
   "forms": {
-    "SgN": "pärgel",
-    "SgG": "pärgli",
-    "SgP": "pärglit"
+    "SgN": "tuuletallaja",
+    "SgG": "tuuletallaja",
+    "SgP": "tuuletallajat"
   },
   "lexemes": [
     {
@@ -14,19 +14,15 @@
         "s"
       ],
       "definitions": [
-        "leebe kirumissõna, mida kasutatakse millegi või kellegi üle pahandades, midagi taunides, harvemini imestuse või üllatuse korral"
+        "hakisuurune punakaspruun röövlind, kes saaki seirates rapleb õhus ühe koha peal (nagu sõtkuks midagi)"
       ],
       "usages": [
         {
-          "text": "Pärgel küll, redel ei ulata.",
+          "text": "Kõrrepõllu kohal hõljus tuuletallaja.",
           "sources": []
         },
         {
-          "text": "Pärgel, kuidas ta kahetses selliseid hetki.",
-          "sources": []
-        },
-        {
-          "text": "Pärgel võtaks!",
+          "text": "Tuuletallajat pole raske märgata, sest tihti istub ta telefonipostil või mõnel muul kõrgel kohal keset lagedat.",
           "sources": []
         }
       ]
@@ -37,17 +33,12 @@
         "s"
       ],
       "definitions": [
-        "kurat, pagan, põrguline"
+        "(tühja töö tegija, mitte tõsiselt võetava inimese kohta)"
       ],
       "usages": [
         {
-          "text": ".. see vanamees pole õige vanamees, vaid mõni põrgust väljatulnud pärgel.",
-          "sources": [
-            {
-              "label": "Juhan Jaik 1933",
-              "detail": "Juhan Jaik. Nõiakott. – Võrumaa jutud. 1933."
-            }
-          ]
+          "text": "Marlon Brando kehastas filmis tuuletallajast noorukit.",
+          "sources": []
         }
       ]
     }

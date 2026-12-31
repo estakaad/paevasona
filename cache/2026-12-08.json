@@ -1,32 +1,44 @@
 {
   "date": "2026-12-08",
-  "word": "ishias",
-  "wordId": 173121,
+  "word": "paaduma",
+  "wordId": 212284,
   "forms": {
-    "SgN": "ishias",
-    "SgG": "ishiase",
-    "SgP": "ishiast"
+    "IndPrSg3": "paadub",
+    "Sup": "paaduma",
+    "Inf": "paaduda"
   },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "s"
+        "v"
       ],
       "definitions": [
-        "nimme-ristluu närvijuurte ja istmikunärvi valud, mis võivad kiirguda ka jalgadesse"
+        "hingelt tuimaks ja tundetuks või jäigaks muutuma"
       ],
       "usages": [
         {
-          "text": "Trepil lõi ishias jalga.",
+          "text": "Kaupmehena olin jõudnud kõvasti paaduda.",
           "sources": []
         },
         {
-          "text": "Teadaolevalt kannatab paavst ishiase käes.",
+          "text": "Süda kalgistus ja paadus.",
           "sources": []
-        },
+        }
+      ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "v"
+      ],
+      "definitions": [
+        "kõvaks, koorikuliseks või praguliseks kuivama, kõvadeks tükkideks ühinema",
+        "(niiskusest) tükki hakkama"
+      ],
+      "usages": [
         {
-          "text": "Kes hingeldab kui pöörane, kes ishiasest köökas, kes veel kümne muu hädaga.",
+          "text": "Põuast paadunud maa.",
           "sources": []
         }
       ]

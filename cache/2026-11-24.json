@@ -1,11 +1,11 @@
 {
   "date": "2026-11-24",
-  "word": "vandiraiuja",
-  "wordId": 253962,
+  "word": "seasilm",
+  "wordId": 231626,
   "forms": {
-    "SgN": "vandiraiuja",
-    "SgG": "vandiraiuja",
-    "SgP": "vandiraiujat"
+    "SgN": "seasilm",
+    "SgG": "seasilma",
+    "SgP": "seasilma"
   },
   "lexemes": [
     {
@@ -14,11 +14,26 @@
         "s"
       ],
       "definitions": [
-        "karile jooksnud laevade röövel (ka pilkenimetusena Hiiu- ja Saaremaa mõne piirkonna randlaste kohta)"
+        "(inimese väikeste kissis silmade kohta)"
       ],
       "usages": [
         {
-          "text": "Kihelkonna kandi vandiraiujad ja Saaremaa viikingid on olnud kuulsad ka ülemeremaades.",
+          "text": "Jõhkardi külmad seasilmad tekitasid hirmu.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "(viletsalt valgustava lambi, varasemal ajal petrooleumilambi kohta)"
+      ],
+      "usages": [
+        {
+          "text": "Laes põles seasilm, ei saanud raamatutki lugeda.",
           "sources": []
         }
       ]

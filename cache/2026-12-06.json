@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "word": "talgud",
-  "wordId": 241674,
+  "word": "sekser",
+  "wordId": 232245,
   "forms": {
-    "SgN": "talgu",
-    "SgG": "talgu",
-    "SgP": "talgut"
+    "SgN": "sekser",
+    "SgG": "sekseri",
+    "SgP": "sekserit"
   },
   "lexemes": [
     {
@@ -14,19 +14,11 @@
         "s"
       ],
       "definitions": [
-        "tasuta ühistöö pakiliste tööde kiireks sooritamiseks"
+        "valik külmi või kuumi suupisteid, hrl ühel vaagnal serveerituna"
       ],
       "usages": [
         {
-          "text": "Külaselts kutsub vana kooliaia korrastamise talgutele.",
-          "sources": []
-        },
-        {
-          "text": "Koristustalgud.",
-          "sources": []
-        },
-        {
-          "text": "Metsaistutustalgud.",
+          "text": "Peolaua sekser.",
           "sources": []
         }
       ]

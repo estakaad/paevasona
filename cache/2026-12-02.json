@@ -1,11 +1,11 @@
 {
   "date": "2026-12-02",
-  "word": "ertshertsog",
-  "wordId": 164860,
+  "word": "loksper",
+  "wordId": 196143,
   "forms": {
-    "SgN": "ertshertsog",
-    "SgG": "ertshertsogi",
-    "SgP": "ertshertsogit"
+    "SgN": "loksper",
+    "SgG": "loksperi",
+    "SgP": "loksperit"
   },
   "lexemes": [
     {
@@ -14,15 +14,10 @@
         "s"
       ],
       "definitions": [
-        "Habsburgide dünastia printside tiitel Austrias",
-        "selle tiitli kandja"
+        "uskumuste kohaselt nõidade pidu, nõiasabat (nt volbriööl)",
+        "koht, kus nõiad käivad kuradiga pidutsemas"
       ],
-      "usages": [
-        {
-          "text": "Austria-Ungari ertshertsog Franz Ferdinand.",
-          "sources": []
-        }
-      ]
+      "usages": []
     }
   ]
 }

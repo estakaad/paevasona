@@ -1,29 +1,22 @@
 {
   "date": "2026-12-04",
-  "word": "udu-umbe",
-  "wordId": 250802,
-  "forms": {},
+  "word": "passija",
+  "wordId": 214255,
+  "forms": {
+    "SgN": "passija",
+    "SgG": "passija",
+    "SgP": "passijat"
+  },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "adv"
+        "s"
       ],
       "definitions": [
-        "umbropsu",
-        "asjata, niisama",
-        "arutult"
+        "teenija, koduabiline"
       ],
-      "usages": [
-        {
-          "text": "Mõned vastused panin küll udu-umbe.",
-          "sources": []
-        },
-        {
-          "text": "Raha kühveldati udu-umbe europrojektidesse.",
-          "sources": []
-        }
-      ]
+      "usages": []
     }
   ]
 }

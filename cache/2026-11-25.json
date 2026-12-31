@@ -1,20 +1,24 @@
 {
   "date": "2026-11-25",
-  "word": "paaka",
-  "wordId": 212291,
-  "forms": {},
+  "word": "vandiraiuja",
+  "wordId": 253962,
+  "forms": {
+    "SgN": "vandiraiuja",
+    "SgG": "vandiraiuja",
+    "SgP": "vandiraiujat"
+  },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "adv"
+        "s"
       ],
       "definitions": [
-        "kõvaks tükiks, kõvaks või koorikuliseks"
+        "karile jooksnud laevade röövel (ka pilkenimetusena Hiiu- ja Saaremaa mõne piirkonna randlaste kohta)"
       ],
       "usages": [
         {
-          "text": "Paaka külmunud muld.",
+          "text": "Kihelkonna kandi vandiraiujad ja Saaremaa viikingid on olnud kuulsad ka ülemeremaades.",
           "sources": []
         }
       ]

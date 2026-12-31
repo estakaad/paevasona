@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "word": "šlakk",
-  "wordId": 240526,
+  "word": "kergeraks",
+  "wordId": 949472,
   "forms": {
-    "SgN": "šlakk",
-    "SgG": "šlaki",
-    "SgP": "šlakki"
+    "SgN": "kergeraks",
+    "SgG": "kergeraksu",
+    "SgP": "kergeraksu"
   },
   "lexemes": [
     {
@@ -14,27 +14,17 @@
         "s"
       ],
       "definitions": [
-        "metallide sulatamisel, rauatöötlemisel või tahkekütuse põlemisel tekkiv paakunud või kokkusulanud tuhaosakestest koosnev jääk"
+        "kergejõustik"
       ],
       "usages": [
         {
-          "text": "Kõrge rauasisaldusega šlakk.",
-          "sources": []
-        }
-      ]
-    },
-    {
-      "dataset": "eki",
-      "pos": [
-        "s"
-      ],
-      "definitions": [
-        "organismi jääkained"
-      ],
-      "usages": [
-        {
-          "text": "Reklaam lubab, et infrapunasoojus stimuleerib organismi puhastumist šlakkidest.",
-          "sources": []
+          "text": "Toksiti pinksi, löödi võrku, taoti kossu ja harrastati isegi kergeraksu.",
+          "sources": [
+            {
+              "label": "Mihkel Tiks 2010",
+              "detail": "Mihkel Tiks. Mängumees. Tallinn: Tänapäev, 2010."
+            }
+          ]
         }
       ]
     }

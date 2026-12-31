@@ -1,11 +1,11 @@
 {
   "date": "2026-11-29",
-  "word": "jõõr",
-  "wordId": 175095,
+  "word": "kirs",
+  "wordId": 181853,
   "forms": {
-    "SgN": "jõõr",
-    "SgG": "jõõra",
-    "SgP": "jõõra"
+    "SgN": "kirs",
+    "SgG": "kirre",
+    "SgP": "kirt"
   },
   "lexemes": [
     {
@@ -14,19 +14,9 @@
         "s"
       ],
       "definitions": [
-        "kirglik, tugev tung või iha millegi järele"
+        "veel sulamata maasisene, ka maapealne jää või jäätükk"
       ],
-      "usages": [
-        {
-          "text": "Pole mul tõuklejajõu jõõra ega trügijatragidust.",
-          "sources": [
-            {
-              "label": "Artur Alliksaar 2022",
-              "detail": "Artur Alliksaar. Päikesepillaja. Tartu: Ilmamaa, 2022."
-            }
-          ]
-        }
-      ]
+      "usages": []
     }
   ]
 }

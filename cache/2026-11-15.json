@@ -1,24 +1,20 @@
 {
   "date": "2026-11-15",
-  "word": "titevarbad",
-  "wordId": 483168,
-  "forms": {
-    "SgN": "titevarvas",
-    "SgG": "titevarba",
-    "SgP": "titevarvast"
-  },
+  "word": "orastele",
+  "wordId": 211546,
+  "forms": {},
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "s"
+        "vrm"
       ],
       "definitions": [
-        "õlu või viin, millega vanasti kostitati lapse sünni puhul"
+        "lootuse peale, millegi tulevikus saada loodetava peale"
       ],
       "usages": [
         {
-          "text": "Külalistele anti titevarbaid.",
+          "text": "Orastele rajatud plaan.",
           "sources": []
         }
       ]

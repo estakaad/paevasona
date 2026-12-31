@@ -1,11 +1,11 @@
 {
   "date": "2026-11-20",
-  "word": "tuuletallaja",
-  "wordId": 248752,
+  "word": "ambroosia",
+  "wordId": 156927,
   "forms": {
-    "SgN": "tuuletallaja",
-    "SgG": "tuuletallaja",
-    "SgP": "tuuletallajat"
+    "SgN": "ambroosia",
+    "SgG": "ambroosia",
+    "SgP": "ambroosiat"
   },
   "lexemes": [
     {
@@ -14,15 +14,11 @@
         "s"
       ],
       "definitions": [
-        "hakisuurune punakaspruun röövlind, kes saaki seirates rapleb õhus ühe koha peal (nagu sõtkuks midagi)"
+        "(Kreeka mütoloogias:) surematuks tegev jumalate toit, ka healõhnaline salv"
       ],
       "usages": [
         {
-          "text": "Kõrrepõllu kohal hõljus tuuletallaja.",
-          "sources": []
-        },
-        {
-          "text": "Tuuletallajat pole raske märgata, sest tihti istub ta telefonipostil või mõnel muul kõrgel kohal keset lagedat.",
+          "text": "Jumalad sõid ambroosiat ja jõid nektarit.",
           "sources": []
         }
       ]
@@ -33,14 +29,39 @@
         "s"
       ],
       "definitions": [
-        "(tühja töö tegija, mitte tõsiselt võetava inimese kohta)"
+        "(millegi väga meeldiva kohta)"
       ],
       "usages": [
         {
-          "text": "Marlon Brando kehastas filmis tuuletallajast noorukit.",
+          "text": "Muusika oli sulaselge ambroosia mu kõrvadele.",
           "sources": []
         }
       ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "Ameerikast pärinev, umbrohuna kõigil mandreil levinud tiheda puhmana kasvav rohttaim või (pool)põõsas"
+      ],
+      "usages": [
+        {
+          "text": "Sel nädalal olid õhus peamised allergeenid puju, ambroosia ja kõrreliste õietolm.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "dataset": "eki",
+      "pos": [
+        "s"
+      ],
+      "definitions": [
+        "seeneniidistik, mis kasvab puiduüraskite käikudes ja millest need putukad toituvad"
+      ],
+      "usages": []
     }
   ]
 }

@@ -1,21 +1,26 @@
 {
   "date": "2026-12-23",
-  "word": "varul",
-  "wordId": 254451,
+  "word": "velpalt",
+  "wordId": 255491,
   "forms": {},
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "postp"
+        "adv"
       ],
       "definitions": [
-        "millegi ajal, aegu"
+        "kavalalt, kelmilt"
       ],
       "usages": [
         {
-          "text": "Jõudis koju veel valge varul.",
-          "sources": []
+          "text": "Siin rebasena velpalt vakka, / seal kostes targu-tobedalt / ta tülli ajas .. / häid noori seljatakka ..",
+          "sources": [
+            {
+              "label": "Betti Alver",
+              "detail": "Betti Alver. Eesti kirjakeele arhiiv. Eesti Keele Instituut. 4,3 mln sedelit, kogutud 1960–2000."
+            }
+          ]
         }
       ]
     }

@@ -1,24 +1,32 @@
 {
   "date": "2026-12-28",
-  "word": "sobe",
-  "wordId": 234864,
+  "word": "tallatakso",
+  "wordId": 1471755,
   "forms": {
-    "SgN": "sobe",
-    "SgG": "sobeda",
-    "SgP": "sobedat"
+    "SgN": "tallatakso",
+    "SgG": "tallatakso",
+    "SgP": "tallataksot"
   },
   "lexemes": [
     {
       "dataset": "eki",
       "pos": [
-        "adj"
+        "s"
       ],
       "definitions": [
-        "(kõigile) sobiv, lihtne ja hea, lahe"
+        "(kõndimise, jalgsi liikumise kohta)"
       ],
       "usages": [
         {
-          "text": "Sobeda jutuga mees.",
+          "text": "Võib hääletada, sõita bussiga või kel veel võhma, saab kasutada tallataksot.",
+          "sources": []
+        },
+        {
+          "text": "Kui on valida tallatakso ja ratta vahel, siis võtan ma alati ratta.",
+          "sources": []
+        },
+        {
+          "text": "Liiklesime tallatakso ja metrooga, ainult lennujaamast hotelli kasutasime taksoteenust.",
           "sources": []
         }
       ]
