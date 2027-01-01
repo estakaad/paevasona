@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>võstma</title>
+      <link>https://xn--pevasna-5wa1n.ee/2027-01-01/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0200</pubDate>
+      <description>vastu võtma</description>
+    </item>
     <item>
       <title>vedus</title>
       <link>https://xn--pevasna-5wa1n.ee/2026-12-31/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-13/</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0200</pubDate>
       <description>mingi laiahaardelise ürituse kavandamisel ja juhtimisel tegutsev võimekate inimeste rühm</description>
-    </item>
-    <item>
-      <title>kuldvillak</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-11-12/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-12/</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0200</pubDate>
-      <description>(Vana-Kreeka mütoloogias:) õnne toov kuldne jääranahk</description>
     </item>
   </channel>
 </rss>

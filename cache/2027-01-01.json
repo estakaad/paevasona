@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "word": "võstma",
+  "wordId": 1413511,
+  "forms": {
+    "Sup": "võstma",
+    "Inf": "võsta",
+    "IndPrSg3": "võstab"
+  },
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "v"
+      ],
+      "definitions": [
+        "vastu võtma"
+      ],
+      "usages": [
+        {
+          "text": "Ta võstab uusi muljeid aeglaselt.",
+          "sources": []
+        },
+        {
+          "text": ".. oled sa võstnud mu vihkamist / ajast mil kõik on detsember ..",
+          "sources": [
+            {
+              "label": "Hannes Varblane 1993",
+              "detail": "Hannes Varblane. *** oled sa kunagi kulgenud… – Sina armasta mind. Tartu/Tallinn: Umara, 1993. https://luuleleid.wordpress.com/tag/hannes-varblane/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
