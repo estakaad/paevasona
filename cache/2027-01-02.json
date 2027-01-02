@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-02",
+  "word": "piripingul",
+  "wordId": 217529,
+  "forms": {},
+  "lexemes": [
+    {
+      "dataset": "eki",
+      "pos": [
+        "adv"
+      ],
+      "definitions": [
+        "ülimal määral pingul"
+      ],
+      "usages": [
+        {
+          "text": "Anna arvab, et õige kleit peab olema piripingul ja hästi ümber.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

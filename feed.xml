@@ -5,8 +5,15 @@
     <link>https://xn--pevasna-5wa1n.ee/</link>
     <description>Eesti keele huvitavad ja harvad sõnad iga päev</description>
     <language>et</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0200</lastBuildDate>
     <atom:link href="https://xn--pevasna-5wa1n.ee/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>piripingul</title>
+      <link>https://xn--pevasna-5wa1n.ee/2027-01-02/</link>
+      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2027-01-02/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0200</pubDate>
+      <description>ülimal määral pingul</description>
+    </item>
     <item>
       <title>võstma</title>
       <link>https://xn--pevasna-5wa1n.ee/2027-01-01/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-14/</guid>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0200</pubDate>
       <description>(tulemuselt) ebaõnnestunud, nurjunud, edasiseks kõlbmatu</description>
-    </item>
-    <item>
-      <title>ajutrust</title>
-      <link>https://xn--pevasna-5wa1n.ee/2026-11-13/</link>
-      <guid isPermaLink="true">https://xn--pevasna-5wa1n.ee/2026-11-13/</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0200</pubDate>
-      <description>mingi laiahaardelise ürituse kavandamisel ja juhtimisel tegutsev võimekate inimeste rühm</description>
     </item>
   </channel>
 </rss>
